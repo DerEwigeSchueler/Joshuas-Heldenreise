@@ -1,8 +1,10 @@
-# Heldenbogen
+# Joshuas Heldenreise
 
 Ein Gewohnheitstracker als Pen-and-Paper-Heldenbogen: Taten nach Zeit und Aufwand, Tellersäulen, Wegkarte, Übungen mit Schritt-für-Schritt-Bildern, Atemübung, Laufbahnen und ein gezeichneter Mentor.
 
-Alles steckt in einer einzigen Datei, `index.html`. Sie läuft in jedem aktuellen Browser, ohne Installation.
+Die App steckt in `index.html` und läuft in jedem aktuellen Browser. `manifest.webmanifest`, `sw.js` und `icons/` sorgen dafür, dass sie sich auf dem Handy als App ablegen und nach dem ersten Öffnen auch offline nutzen lässt.
+
+**iPhone:** in Safari öffnen, Teilen, „Zum Home-Bildschirm“. **Android:** in Chrome öffnen, Menü, „App installieren“ oder „Zum Startbildschirm hinzufügen“.
 
 ## Daten
 
